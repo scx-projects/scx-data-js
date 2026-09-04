@@ -1,0 +1,13 @@
+### npm ###
+node_modules/
+package-lock.json
+
+### Build ###
+target/
+*.tgz
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr

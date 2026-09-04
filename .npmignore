@@ -1,0 +1,18 @@
+### Test ###
+_test/
+
+### GitHub ###
+.github/
+
+### EditorConfig ###
+.editorconfig
+
+### Build ###
+target/
+*.tgz
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr

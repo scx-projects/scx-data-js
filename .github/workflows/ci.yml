@@ -1,0 +1,34 @@
+name: CI
+on:
+  - push
+  - pull_request
+  - workflow_dispatch
+jobs:
+  ci:
+    name: CI
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v7
+
+      - name: 配置 Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: 安装 npm 依赖
+        run: npm install
+
+      - name: 运行测试
+        run: node --test
+
+      - name: npm 构建
+        run: |
+          mkdir -p target
+          npm pack --pack-destination ./target
+
+      - name: 上传构建产物
+        uses: actions/upload-artifact@v7
+        with:
+          name: scx-data-js-artifact
+          path: ./target/*.tgz

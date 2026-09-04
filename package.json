@@ -1,0 +1,13 @@
+{
+  "name": "@scx-projects/scx-data-js",
+  "version": "0.0.1",
+  "description": "SCX Data JS",
+  "license": "MIT",
+  "author": "scx567888",
+  "exports": "./index.js",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scx-projects/scx-data-js.git"
+  }
+}
